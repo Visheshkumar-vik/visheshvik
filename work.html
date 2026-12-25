@@ -24,7 +24,7 @@
   <meta name="theme-color" content="#0A0A0A" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/fontawesome.min.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css" />
-  <link rel="stylesheet" href="styles.css?v=20261104h" />
+  <link rel="stylesheet" href="styles.css?v=20261226a" />
 </head>
 <body>
 
@@ -74,6 +74,20 @@
     <h2 class="section-h">Start here</h2>
 
     <article class="hl hl-stent">
+      <section class="hl-pub" id="publication" aria-labelledby="pub-title">
+        <div>
+          <p class="hl-pub-label">Publication &middot; LEAP Australia &middot; Dec 2026</p>
+          <h3 class="hl-pub-title" id="pub-title"><a href="https://www.leapaust.com.au/blog/fea/stentforge-part-1-the-competition-and-the-challenge/" target="_blank" rel="noopener">StentForge, Part 1: The Competition and the Challenge</a></h3>
+          <p class="hl-pub-by"><b>Vishesh Kumar</b> (lead author) and Jignesh Makineni</p>
+          <p class="hl-pub-desc">LEAP Australia, the Ansys partner that ran the BIOSIM 2026 Hackathon with RMIT, published the first article of our StentForge series on its engineering blog.</p>
+          <p class="hl-links"><a href="https://www.leapaust.com.au/blog/fea/stentforge-part-1-the-competition-and-the-challenge/" class="hl-pub-btn" target="_blank" rel="noopener">Read the article at LEAP Australia &rarr;</a></p>
+        </div>
+        <div class="hl-pub-role">
+          <p class="hl-pub-label">My contribution, highlighted in the article</p>
+          <blockquote class="hl-pub-quote" cite="https://www.leapaust.com.au/blog/fea/stentforge-part-1-the-competition-and-the-challenge/">&ldquo;led the StentForge team&rsquo;s stent geometry, mechanical and CFD work&rdquo;</blockquote>
+          <p class="hl-pub-desc">The article also credits me with the pipeline, the stent and artery generators, the staged release of the stent, the design campaign on a 56-core workstation, and the optiSLang and SimAI models.</p>
+        </div>
+      </section>
       <figure class="proj-video"><video controls muted loop playsinline preload="metadata" data-autoplay poster="img/projects/stent-demo-poster.webp" aria-label="StentForge demo video"><source src="video/stentforge-demo.mp4" type="video/mp4" /></video><figcaption>Demo, 2 min 51 s: five numbers make one stent; meshing, crimping, expansion in the narrowed artery and staged release (Mechanical APDL); blood speed and wall shear stress, steady and over one heartbeat (Fluent); then the optiSLang and SimAI surrogates predicting new designs</figcaption></figure>
       <div class="hl-grid">
         <div>
@@ -126,7 +140,7 @@
         <p class="entry-org">OENG1168 Capstone &middot; RMIT University &middot; with LEAP Australia and ANSYS &middot; Team of 3 &middot; Supervised by Dr Kiao Inthavong and Dr Xinying Liu</p>
         <p class="entry-desc">Team StentForge&apos;s project was recognised as the best project at the BIOSIM 2026 Hackathon, run by LEAP Australia and RMIT across 2026. Built the whole pipeline end to end: stent generator, artery, meshing, crimp, expansion and release all in Mechanical APDL, strut-resolved CFD in Fluent and the Pareto ranking. Ran the 101 design campaign on a 56 core RMIT workstation (with up to 13 Ansys solves at a time) after having first set it up on NCI Gadi.</p>
         <p class="entry-tags"><span>Ansys Mechanical APDL</span><span>Ansys Fluent</span><span>optiSLang</span><span>SimAI</span><span>PyMAPDL</span><span>HPC</span></p>
-        <p class="entry-link"><a href="#highlights" class="link-inline">Demo video and supervisor&apos;s note &uarr;</a> &middot; <a href="https://www.linkedin.com/posts/xinyingl_congratulations-to-the-whole-team-it-ugcPost-7519157223474876416-ypT3/" class="link-inline" target="_blank" rel="noopener">Dr Xinying Liu&apos;s LinkedIn post &rarr;</a></p>
+        <p class="entry-link"><a href="https://www.leapaust.com.au/blog/fea/stentforge-part-1-the-competition-and-the-challenge/" class="link-inline" target="_blank" rel="noopener">Published by LEAP Australia: StentForge, Part 1 &rarr;</a> &middot; <a href="#highlights" class="link-inline">Demo video and supervisor&apos;s note &uarr;</a> &middot; <a href="https://www.linkedin.com/posts/xinyingl_congratulations-to-the-whole-team-it-ugcPost-7519157223474876416-ypT3/" class="link-inline" target="_blank" rel="noopener">Dr Xinying Liu&apos;s LinkedIn post &rarr;</a></p>
       </div>
     </article>
 
@@ -262,6 +276,7 @@
           <div class="pa-row"><span class="pa-n">2</span><p class="pa-who">Jignesh Makineni<span>30&nbsp;%</span></p><p class="pa-what"><b>Led</b> CFD and verification and validation (V&amp;V). <b>Built</b> the patient artery processing, PyFluent solving and V&amp;V runs, and the sampling method for the stent generator.</p></div>
           <div class="pa-row"><span class="pa-n">3</span><p class="pa-who">Harshita Bhandari<span>30&nbsp;%</span></p><p class="pa-what"><b>Led</b> V&amp;V, pipeline physics and research. <b>Built</b> the CFD V&amp;V, mesh independence (GCI), pipeline physics and boundary-condition checks, OSI and TAWSS post-processing, and patient artery processing.</p></div>
         </div>
+        <p class="proj-recog"><b>Publication.</b> V. Kumar and J. Makineni, &ldquo;StentForge, Part 1: The Competition and the Challenge&rdquo;, LEAP Australia blog, Dec 2026. <a href="https://www.leapaust.com.au/blog/fea/stentforge-part-1-the-competition-and-the-challenge/" class="link-inline" target="_blank" rel="noopener">Read it &rarr;</a></p>
         <p class="proj-recog"><b>Supervisor&apos;s recognition.</b> Dr Xinying Liu congratulated the team publicly: &ldquo;A fantastic achievement and an amazing journey.&rdquo; <a href="https://www.linkedin.com/posts/xinyingl_congratulations-to-the-whole-team-it-ugcPost-7519157223474876416-ypT3/" class="link-inline" target="_blank" rel="noopener">Her LinkedIn post &rarr;</a> &middot; <a href="#highlights" class="link-inline">Demo video &uarr;</a></p>
       </div>
       <div class="proj-figs"><figure><img src="img/projects/stent-in-artery.webp" alt="Stent inside the artery at full expansion: fluid-domain walls (Ansys Fluent)" loading="lazy" /><figcaption>Stent inside the artery at full expansion: fluid-domain walls (Ansys Fluent)</figcaption></figure><figure><img src="img/projects/stent-best-design.webp" alt="Best design at full expansion (Mechanical APDL)" loading="lazy" /><figcaption>Best design at full expansion (Mechanical APDL)</figcaption></figure><figure><img src="img/projects/stent-wss.webp" alt="Wall shear stress on the artery wall, best design, steady flow at 0.26 m/s (Ansys Fluent)" loading="lazy" /><figcaption>Wall shear stress on the artery wall, best design, steady flow at 0.26 m/s (Ansys Fluent)</figcaption></figure><figure><img src="img/projects/stent-pareto.webp" alt="Expander pressure against in-air recoil, 31 designs on the Pareto front" loading="lazy" /><figcaption>Expander pressure against in-air recoil, 31 designs on the Pareto front</figcaption></figure></div>
