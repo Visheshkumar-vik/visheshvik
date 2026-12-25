@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+
+  <!-- Google tag (gtag.js) — GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JEJWQ7YZPC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JEJWQ7YZPC');
+  </script>
+
+  <title>Publications &mdash; Vishesh Kumar</title>
+  <meta name="description" content="Published work by Vishesh Kumar: StentForge, Part 1, a lead-author article on the LEAP Australia engineering blog. Full article." />
+  <meta property="og:title" content="StentForge, Part 1: The Competition and the Challenge" />
+  <meta property="og:image" content="https://vikvishesh.me/img/publications/p1-share.jpg" />
+  <link rel="icon" href="favicon.ico?v=2" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png?v=2" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/fontawesome.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css" />
+  <link rel="stylesheet" href="styles.css?v=20261226c" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><span class="full">Vishesh Kumar</span><span class="short">VK</span><span class="slash">Mechanical Engineer</span></a>
+    <ul class="nav-list">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="publications.html" class="active">Publications</a></li>
+      <li><a href="thoughts.html">Writing</a></li>
+      <li><a href="iradda.html">Iradda</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+  <section class="hero">
+  <div class="col">
+    <p class="section-label">Publications</p>
+    <h1 class="hero-name hero-name--page">Published <em>work.</em></h1>
+    <ol class="pub-list">
+      <li>
+        <span class="pub-when">Dec 2026</span>
+        <div>
+          <p class="pub-title"><a href="#stentforge-part-1">StentForge, Part 1: The Competition and the Challenge</a></p>
+          <p class="pub-by"><b>Vishesh Kumar</b> (lead author) and Jignesh Makineni. LEAP Australia engineering blog.</p>
+          <p class="pub-links"><a href="#stentforge-part-1" class="link-inline">Read the full article below &darr;</a> &middot; <a href="https://www.leapaust.com.au/blog/fea/stentforge-part-1-the-competition-and-the-challenge/" class="link-inline" target="_blank" rel="noopener">Original at LEAP Australia &nearr;</a></p>
+        </div>
+      </li>
+      <li class="soon">
+        <span class="pub-when">2027</span>
+        <div>
+          <p class="pub-title">StentForge, Parts 2 and 3</p>
+          <p class="pub-by">With LEAP Australia, to be published next year.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+  </section>
+
+  <article class="section" id="stentforge-part-1">
+  <div class="col">
+    <div class="art">
+      <header class="art-head">
+        <p class="section-label">Part 1 of 3 &middot; December 2026</p>
+        <h2 class="art-title">StentForge, Part 1: The Competition and the Challenge</h2>
+        <p class="art-by"><b>Vishesh Kumar</b> and <b>Jignesh Makineni</b>, StentForge, RMIT University</p>
+        <p class="art-src">First published by <a href="https://www.leapaust.com.au/blog/fea/stentforge-part-1-the-competition-and-the-challenge/" class="link-inline" target="_blank" rel="noopener">LEAP Australia</a> as a guest article. This is the authors&rsquo; copy.</p>
+      </header>
+      <figure class="art-fig"><img src="img/publications/p1-featured.webp" width="1200" height="290" alt="A coronary stent inside a narrowed artery, cut open to show the stent and the plaque" /><figcaption>A Coronary Stent Inside a Narrowed Artery</figcaption></figure>
+      <div class="art-body">
+<p>In order to keep open a narrowed artery, a coronary stent consists of a multitude of thin struts. Although these need to be as strong as possible in order to prevent collapse of the stent structure, each strut also disturbs the local blood flow along the artery wall, so a stronger stent can be worse for the blood. Thus, there is rarely a design that comes out best on both aspects. We addressed this challenge as a simulation exercise for a pilot competition of student teams in 2026. In order to assess the impact of a stent on blood flow in a diseased artery, the stent had to be deployed within the artery first.</p>
+<p>We were one of the two teams that took on the challenge as StentForge (Vishesh Kumar, Jignesh Makineni and Harshita Bhandari). Over the two semesters of the RMIT engineering capstone, we designed an automated workflow to generate a stent based on 5 design numbers and assess its performance by deploying it in a stenosed artery, simulating the blood flow through it and ranking it against the other designs in the study. This part covers the competition, the constraints we worked under and the support we had from LEAP Australia. Parts 2 and 3, written by all three of us, cover the simulations we did to assess the performance of the stents and the results we got.</p>
+<h2 id="a-seven-stage-brief">A seven-stage brief</h2>
+<p>The 2026 competition is now called BioSim 2026 (<a href="https://www.biosim.au/competitions" target="_blank" rel="noopener">biosim.au/competitions</a>), a pilot year for an annual inter-university biomedical simulation competition. We knew it as the RMIT-LEAP Biomed Hackathon, which was also the title of our capstone project. The &lsquo;Design the stent that saves a life&rsquo; brief has 7 published stages for the competition, which are listed below.</p>
+<ol>
+<li>CFD of an ideal stenosis (i.e. a smooth narrowing in a straight tube).</li>
+<li>Design of a stent as a shape memory alloy.</li>
+<li>A diseased artery with fluid-structure interaction.</li>
+<li>Virtual implantation of the stent.</li>
+<li>Design criteria: pressure drop, flow recovery, wall shear stress and stasis.</li>
+<li>A design challenge on a 3D artery geometry.</li>
+<li>A design review before a judging panel.</li>
+</ol>
+<p>All required simulations were to be run in the simulation package Ansys, using Fluent, SpaceClaim and Mechanical. LEAP Australia provided the necessary training for use of the package.</p>
+<p>The word &lsquo;hackathon&rsquo; instantly brings to mind a weekend-long competition where students require minimal instruction and complete the project within a short span of time. BioSim 2026, the RMIT-LEAP Biomed Hackathon, or more accurately the pilot competition for BioSim 2027, was our two-semester RMIT engineering capstone (Part A/semester 1 design work completed for the most part by hand in Ansys Workbench, and Part B/semester 2 design space exploration completed as an automated design study). We had three joint reviews, on 22 April, 22 May and 19 August, with our academic supervisor, Associate Professor Kiao Inthavong, and engineers from LEAP Australia. Both teams presented at the May and August reviews. Between reviews we met regularly with our supervisor, Dr Xinying Liu. The capstone ended with EnGenius, RMIT&rsquo;s final-year project exhibition, and the final report.</p>
+<p>The pilot competition followed the same training route and submission requirements as BioSim 2027. BioSim 2027 is the next round of this annual inter-university competition for biomedical simulation. It moves on to cerebral aneurysms and flow diverters as the design problem and is open to teams from the participating universities.</p>
+<h2 id="how-we-read-the-brief">How we read the brief</h2>
+<p>A balloon-expandable stainless steel coronary stent was chosen as the application of interest. For Stage 6, a study of many stents in one lesion was used as the basis for comparison of the various designs.</p>
+<p>This choice had significant implications for the course of the project. In order to compare many different designs in a single lesion, the stent geometry must be generated from numbers rather than drawn by hand for each design. Thus we wrote a stent generator which takes 5 numbers as input (strut width, wall thickness, number of crowns, ring height and crown radius) and outputs a complete stent.</p>
+<figure class="art-fig"><video muted loop playsinline preload="none" data-autoplay width="1000" height="148" poster="img/publications/p1-five-numbers.webp" aria-label="One Stent, Built by the Generator from Five Design Numbers (animation)"><source src="video/p1-five-numbers.mp4" type="video/mp4" /></video><figcaption>One Stent, Built by the Generator from Five Design Numbers</figcaption></figure>
+<p>If you change some of the numbers, the same code will return a different stent.</p>
+<figure class="art-fig"><video muted loop playsinline preload="none" data-autoplay width="1000" height="148" poster="img/publications/p1-other-designs.webp" aria-label="Another Stent Design from the Same Generator (animation)"><source src="video/p1-other-designs.mp4" type="video/mp4" /></video><figcaption>Another Stent Design from the Same Generator</figcaption></figure>
+<h2 id="four-constraints-and-the-decisions-they-forced">Four constraints and the decisions they forced</h2>
+<p>Most of what we built follows from four constraints.</p>
+<p>First, model size. In semester 1 we were on student licences, which limit Ansys Fluent models to 512,000 cells, as opposed to research licences, which allow much larger models. Thus, the first structural artery model had to be cut to 10 mm length for simulation in Part A, with the larger artery models left for semester 2, when we had research licences.</p>
+<p>The second constraint was coupling. Originally we had intended to do a fully coupled FSI simulation for Stage 3, but at the first joint review we were advised instead to first deploy the stent and then solve the flow through the deformed artery (with rigid walls). The compute budget pointed the same way. Dr Liu had allocated us 30,000 service units on NCI Gadi (the national supercomputer), and our rough estimate for the FSI alone came out to be about 40,000 service units. Thus we chose to go with a one-way coupling approach where the structural solver is run first to deploy the stent, and then the pulsatile CFD solver is run on the deformed lumen to get the flow solutions. This was a simple but useful simulation for Stage 3, and fully coupled FSI simulations for this stage of stenting remain to be done in future work.</p>
+<figure class="art-fig"><video muted loop playsinline preload="none" data-autoplay width="1000" height="254" poster="img/publications/p1-stent-in-artery.webp" aria-label="The Stent Positioned in the Narrowed Artery (animation)"><source src="video/p1-stent-in-artery.mp4" type="video/mp4" /></video><figcaption>The Stent Positioned in the Narrowed Artery</figcaption></figure>
+<p>The third constraint was reliability. The structural solver was unreliable on Gadi: out of 53 attempts, 41 crashed and only 9 converged. To combat this, we completed the structural work on a shared 56-core HP Z8 workstation at RMIT, which other researchers book during the day, so we ran our cases overnight and at weekends. The pulsatile CFD campaign ran on Gadi, as detailed in Part 2.</p>
+<p>The fourth constraint has to do with time. It was mid-September when access to the workstation was granted. This was less than six weeks prior to the final report submission date of 25 October, alongside a full course load, so in terms of running cases, all work was set up to run as scripts in the end. The first campaign of runs took a weekend to run in late September, while the final campaign of runs took about four days to run in early October. Each design was run on 4 cores with a 9-hour wall-clock limit. The Ansys SimAI installer arrived just prior to the first campaign, so the SimAI models were set up and tested alongside the campaign runs. No physical testing was undertaken, so every result in this series comes from simulation.</p>
+<h2 id="how-leap-australia-helped">How LEAP Australia helped</h2>
+<p>LEAP Australia are our industry partner for this project. We have had access to LEAP Australia&rsquo;s learning portal from the very start, and in Semester 1 they released a starter pack of worked stent problems as Ansys Workbench archives for us to work through: a balloon and stent, stent crimping, a stent in an artery with plaque and a three-layer vessel, plus a ready-made stent model.</p>
+<p>LEAP&rsquo;s engineers attended all 3 joint reviews, and their advice was practical. The simulation results did not need to be of journal quality, and at that stage the number of nodes in the model could be in the order of 40,000 to 50,000. They also recommended using a single unambiguous metric to rank designs, and sampling the design space using a Latin hypercube. The node budget was particularly useful, as our initial intention was to keep adding more and more mesh to create a very fine mesh.</p>
+<p>When the work was transferred to Gadi for Ansys Fluent runs, LEAP provided further assistance. We used journal files for Fluent solves and were assisted in regard to the Python versions on the cluster. The Ansys software is covered under RMIT&rsquo;s academic licences and we are grateful to Dr Liu for allocation of 30,000 service units on Gadi. Following our report LEAP Australia offered us the opportunity to present our findings in November and to write this series.</p>
+<h2 id="what-we-set-out-to-deliver">What we set out to deliver</h2>
+<p>We tried to focus the very long brief down to a single question that could be answered by October: one idealised lesion sized from a real patient scan; one family of stents; and ranking of designs within that lesion using the four objectives laid out in Part 2. What we have delivered is a tool which takes 5 stent design numbers and returns the stents ranked in the one idealised lesion, with no manual steps in between. We do not attempt to predict the outcome in patients.</p>
+<figure class="art-fig"><video muted loop playsinline preload="none" data-autoplay width="1000" height="194" poster="img/publications/p1-expansion.webp" aria-label="The Stent in the Narrowed Artery, from Crimped to Expanded (animation)"><source src="video/p1-expansion.mp4" type="video/mp4" /></video><figcaption>The Stent in the Narrowed Artery, from Crimped to Expanded</figcaption></figure>
+<p>The work had two sides. The pipeline and structural side covered the stent and artery generators, deployment in Ansys Mechanical APDL, blood-domain meshing, the peel-off release, the workstation campaigns and the optiSLang and SimAI surrogate models. The flow side covered the patient artery, the pulsatile CFD on Gadi, the flow checks, and the data analysis and post-processing.</p>
+<h2 id="parts-2-and-3">Parts 2 and 3</h2>
+<p>The simulations, the optiSLang and SimAI work and the results are all discussed in Parts 2 and 3 of this series, including the interesting result that only 38 of the 97 designs we placed in the lesion fully expanded. The whole project is outlined in the three-minute video below.</p>
+<figure class="art-fig art-video"><video controls muted playsinline preload="none" poster="img/projects/stent-demo-poster.webp" aria-label="The Whole Simulation Story in One Video"><source src="video/stentforge-demo.mp4" type="video/mp4" /></video><figcaption>The Whole Simulation Story in One Video</figcaption></figure>
+<h2>About the authors</h2>
+<div class="art-authors">
+<p><b>Vishesh Kumar</b><span>Lead author</span></p>
+<p>Vishesh Kumar completed his mechanical engineering degree at RMIT University in 2026. He led the StentForge team&rsquo;s stent geometry, mechanical and CFD work, developed the StentForge pipeline, the stent and artery generators and the peel-off release, ran the pipeline campaign on a 56-core workstation, ported the FEA to NCI Gadi, and independently built and trained the Ansys optiSLang and SimAI models.</p>
+<p><b>Jignesh Makineni</b></p>
+<p>Jignesh Makineni led the CFD, validation and verification, and the data analysis and post-processing. He reviewed the ASOCA lesions and ran the pulsatile CFD campaign on NCI Gadi.</p>
+</div>
+      </div>
+      <p class="art-end"><a href="work.html#highlights" class="link-inline">StentForge: demo video, results and figures &rarr;</a> &middot; <a href="https://www.leapaust.com.au/blog/fea/stentforge-part-1-the-competition-and-the-challenge/" class="link-inline" target="_blank" rel="noopener">Original at LEAP Australia &nearr;</a></p>
+    </div>
+  </div>
+  </article>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-name">Vishesh Kumar</div>
+      <div class="footer-tag">Melbourne &middot; 2026</div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="thoughts.html">Writing</a>
+      <a href="iradda.html">Iradda</a>
+      <a href="https://www.linkedin.com/in/vikvisheshkumar" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+      <a href="https://github.com/Visheshkumar-vik" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js?v=20261104b"></script>
+</body>
+</html>
